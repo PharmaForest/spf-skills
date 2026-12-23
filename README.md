@@ -36,9 +36,8 @@ If you clearly state that your instructions or questions are related to SPF, the
 
 If your entire project is related to SPF, you can add this information to AGENTS.md or your custom instructions so you don’t need to mention it in every message.
 
-## Navigator as an Agent (Experimental)
-In addition to using the skills directly, you can configure Navigators of the PharmaForest provided as a GPTs as a custom agent in supported coding-agent environments.  
-This feature is currently experimental.
+## Navigator as an Agent
+In addition to using the skills directly, you can configure Navigators of the PharmaForest as a custom agent in supported coding-agent environments.  
 
 Agent definitions are available in the following directories:  
 - `agents/`: Markdown definitions for Claude Code, GitHub Copilot, OpenCode, Antigravity, and other compatible coding-agent environments
